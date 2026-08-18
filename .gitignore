@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+cache.sqlite3
+briefing_*.md
+briefing_*_log.json
+eval_results/*.json
+eval_results/eval_report.md
+.env
